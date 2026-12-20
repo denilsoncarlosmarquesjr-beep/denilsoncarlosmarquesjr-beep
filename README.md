@@ -1,16 +1,20 @@
-## Hi there 👋
+# Denilson Marques Jr.
 
-<!--
-**denilsoncarlosmarquesjr-beep/denilsoncarlosmarquesjr-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista Central de Vagas Jr. na Unimed Rio Preto, unindo experiência em regulação hospitalar com análise de dados.
 
-Here are some ideas to get you started:
+Criei análises de volumetria, acompanhamento de cumprimento de SLA e auditoria dos indicadores de remoções, usando Power BI e Excel avançado para transformar dados operacionais em informação para decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Ferramentas
+
+- Power BI
+- Excel avançado
+- Análise de dados e dashboards
+
+## Formação
+
+- Ciência de Dados — Cruzeiro do Sul
+- Análise e Desenvolvimento de Sistemas — IPOG
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/denilson-marques-jr
